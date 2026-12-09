@@ -1,20 +1,20 @@
 {
-  "name": "pan_os_python",
-  "package": "pan-os-python",
-  "version": "1.0.0",
-  "title": "مكتبة pan_os_python — مكتبة panos للغة APL للغة APL",
-  "description": "مكتبة panos للغة APL. كلمات عربية للغة APL تلف حزمة panos.",
-  "entry": "pan_os_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pan-os-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pan_os_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pan_os_python"
+ "name": "pan_os_python",
+ "package": "pan-os-python",
+ "version": "1.0.0",
+ "title": "مكتبة pan_os_python للغة APL",
+ "description": "مكتبة panos للغة APL. كلمات عربية للغة APL تلف حزمة panos.",
+ "entry": "pan_os_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pan-os-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pan_os_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pan_os_python"
 }

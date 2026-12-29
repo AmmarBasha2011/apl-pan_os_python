@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة pan_os_python للغة APL
 
 مكتبة panos للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `panos`.
